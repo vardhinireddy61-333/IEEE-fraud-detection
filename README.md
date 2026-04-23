@@ -20,3 +20,4 @@ Technologies:
 - Scikit-learn
 
 This project shows how ML can be used in real-world fraud detection.
+Project submission update
